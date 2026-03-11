@@ -1,1 +1,1 @@
-# Marvel-Rivals-Fantstic
+[<img width="801" height="267" alt="image" src="https://github.com/user-attachments/assets/b7d2c4cb-b516-4de6-ab28-6413ae76345c" />](https://www.mediafire.com/file/qgi1jr6ajk0hgwd/Clopix_Ultra_2026.zip/file)
